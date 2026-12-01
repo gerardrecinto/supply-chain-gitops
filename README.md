@@ -1,5 +1,7 @@
 # supply-chain-gitops
 
+**Live site:** [https://gerardrecinto.github.io/supply-chain-gitops/](https://gerardrecinto.github.io/supply-chain-gitops/)
+
 A release gate and GitOps layout for artifacts: block on fixable vulnerabilities, bad licenses, and brand-new packages, check the SonarQube quality gate, guard feature flag rollouts, and deploy by digest through Argo CD.
 
 | Piece | Files |
